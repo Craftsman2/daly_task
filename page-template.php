@@ -52,10 +52,10 @@ $storageError = !empty($GLOBALS['TASKS_STORAGE_ERROR']);
 							<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
                             <input type="checkbox" data-id="task-2" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
 							<div class="task-content flex flex-wrap items-center gap-x-4 flex-grow">
-                            <a href="https://www.avito.ru/moskva_i_mo/hobbi_i_otdyh?cd=1&q=wegym+%D0%BA%D1%83%D1%82%D1%83%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9" target="_blank" class="task-link group">
+                            <a href="https://www.avito.ru/moskva/hobbi_i_otdyh?context=H4sIAAAAAAAA_wEmANn_YToxOntzOjE6InkiO3M6MTY6IjNXYkNPUlVKWXc4MEhyMGsiO31rk-zEJgAAAA&localPriority=0&q=wegym&s=104" target="_blank" class="task-link group">
                                 <span class="task-text text-indigo-600 group-hover:text-indigo-800 text-lg select-none cursor-pointer underline decoration-dotted">Wegym</span>
                             </a>
-                            <a href="https://www.avito.ru/moskva_i_mo/hobbi_i_otdyh?cd=1&context=H4sIAAAAAAAA_wEmANn_YToxOntzOjE6InkiO3M6MTY6ImNyUXlteW1LeXdyTGxhWjUiO30T1CZYJgAAAA&localPriority=0&q=world+class+%D0%B0%D0%BC%D0%B8%D0%BD%D1%8C%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9" target="_blank" class="task-link group">
+                            <a href="https://www.avito.ru/moskva/hobbi_i_otdyh?cd=1&context=H4sIAAAAAAAA_wEmANn_YToxOntzOjE6InkiO3M6MTY6InNhQ1ZoOXdwaFo1b2pYR1YiO32DkLOlJgAAAA&localPriority=0&q=world+class+%D0%B0%D0%BC%D0%B8%D0%BD%D1%8C%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9&s=104" target="_blank" class="task-link group">
                                 <span class="task-text text-indigo-600 group-hover:text-indigo-800 text-lg select-none cursor-pointer underline decoration-dotted">World class</span>
                             </a>
                             </div>
@@ -82,6 +82,26 @@ $storageError = !empty($GLOBALS['TASKS_STORAGE_ERROR']);
                             <input type="checkbox" data-id="task-6" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Тиньков кешбек (сашкин)</span>
                         </li>
+						
+							
+						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
+                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (мой) крутилка + адве календарь</span>
+                        </li>
+						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
+                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (мамин) крутилка + адве календа</span>
+                        </li>
+						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
+                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (отец) крутилка + адве календар</span>
+                        </li>
+						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
+                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (сашкин) крутилка + адве календ</span>
+                        </li>
+						
+
 						 <li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
                             <input type="checkbox" data-id="task-7" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Помыть рожу и намазать кремом</span>
