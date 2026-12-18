@@ -85,33 +85,33 @@ $storageError = !empty($GLOBALS['TASKS_STORAGE_ERROR']);
 						
 							
 						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-7" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (мой) крутилка + адве календарь</span>
                         </li>
 						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-8" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (мамин) крутилка + адве календа</span>
                         </li>
 						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-9" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (отец) крутилка + адве календар</span>
                         </li>
 						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-1" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-10" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Яндекс (сашкин) крутилка + адве календ</span>
                         </li>
 						
 
 						 <li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-7" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-11" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Помыть рожу и намазать кремом</span>
                         </li>
 						 <li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-8" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-12" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Миноксидил</span>
                         </li>
 						 <li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-9" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-13" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Протеин</span>
                         </li>
 						
@@ -123,15 +123,15 @@ $storageError = !empty($GLOBALS['TASKS_STORAGE_ERROR']);
                     <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2 px-3">Вечером:</h2>
                     <ul class="space-y-1">
                         <li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-11" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-14" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Протеин</span>
                         </li>
 						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-12" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-15" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Миноксидил</span>
                         </li>
 						<li class="flex items-start gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-14" class="task-checkbox mt-1.5 w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-16" class="task-checkbox mt-1.5 w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <div class="task-content flex flex-col flex-grow">
                                <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Помыть и намазать рожу:</span>
                                 <!-- Описание мелким шрифтом -->
@@ -146,7 +146,7 @@ $storageError = !empty($GLOBALS['TASKS_STORAGE_ERROR']);
                             </div>
                         </li>
 						<li class="flex items-center gap-3 p-2 rounded-lg hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-200">
-                            <input type="checkbox" data-id="task-15" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
+                            <input type="checkbox" data-id="task-17" class="task-checkbox w-5 h-5 text-indigo-600 rounded focus:ring-indigo-500 cursor-pointer">
                             <span class="task-text text-gray-700 text-lg select-none cursor-pointer">Меню на завтра</span>
                         </li>
                     </ul>
